@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOVA GPT</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1020;
+  color: white;
+}
+header {
+  padding: 22px;
+  text-align: center;
+  border-bottom: 1px solid #27324b;
+}
+.logo { color: #8b9cff; font-size: 30px; font-weight: bold; }
+main {
+  max-width: 750px;
+  margin: 90px auto;
+  padding: 20px;
+  text-align: center;
+}
+h1 { font-size: 38px; }
+p { color: #aab5ca; }
+.chat {
+  display: flex;
+  margin-top: 35px;
+  gap: 10px;
+}
+input {
+  flex: 1;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #394765;
+  background: #18223a;
+  color: white;
+  min-width: 0;
+}
+button {
+  padding: 15px 20px;
+  background: #6578ff;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  cursor: pointer;
+}
+#reply {
+  margin-top: 25px;
+  color: #c7d1e7;
+}
+footer { text-align: center; color: #8290aa; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">✦ ANOVA GPT</div>
+  <p>Your AI, Your World.</p>
+</header>
+<main>
+  <h1>Welcome to ANOVA GPT</h1>
+  <p>Your public AI assistant is coming soon.</p>
+  <div class="chat">
+    <input id="question" placeholder="Ask anything...">
+    <button onclick="ask()">Send</button>
+  </div>
+  <div id="reply">AI connection is not set up yet.</div>
+</main>
+<footer>© 2026 ANOVA GPT</footer>
+<script>
+function ask() {
+  const q = document.getElementById("question").value.trim();
+  if (!q) return;
+  document.getElementById("reply").textContent =
+    "Your question: " + q +
+    " — AI connection is coming soon!";
+}
+</script>
+</body>
+</html>
